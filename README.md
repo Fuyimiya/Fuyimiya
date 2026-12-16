@@ -6,17 +6,20 @@ Formação em **Sistemas para Internet** na **Fatec Jaú**, com foco em desenvol
 
 ## Áreas de conhecimento
 
-- Desenvolvimento web
-- Cibersegurança
-- Redes de computadores
-- Criação de materiais visuais com Canva
+💻 Desenvolvimento web<br>
+🔐 Cibersegurança<br>
+🌐 Redes de computadores<br>
+🎨 Criação de materiais visuais com Canva<br>
 
 ## Projetos em destaque
 
-- **[Portfólio Tomoshi Works](https://github.com/Fuyimiya/portifolio-Tomoshi-Works)** — portfólio com meus projetos, incluindo os trabalhos acadêmicos desenvolvidos na Fatec Jaú. [Ver o site](https://portifoliotomoshiworks.vercel.app)
-- **[Ticket Trade](https://github.com/Ticket-Trade/Apresenta-o)** — projeto em equipe da Fatec Jaú: marketplace de ingressos para eventos, com apresentação do sistema.
-- **[Agente_Emprego (EditalRadar)](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
-- **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — repositório acadêmico com projetos e estudos da minha formação na Fatec Jaú.
+💼 **[Portfólio Tomoshi Works](https://github.com/Fuyimiya/portifolio-Tomoshi-Works)** — portfólio com meus projetos, incluindo os trabalhos acadêmicos desenvolvidos na Fatec Jaú. [Ver o site](https://portifoliotomoshiworks.vercel.app)
+
+🎫 **[Ticket Trade](https://github.com/Ticket-Trade/Apresenta-o)** — projeto em equipe da Fatec Jaú: marketplace de ingressos para eventos, com apresentação do sistema.
+
+🤖 **[Agente_Emprego (EditalRadar)](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
+
+📚 **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — repositório acadêmico com projetos e estudos da minha formação na Fatec Jaú.
 
 ## Formação
 
