@@ -21,3 +21,18 @@ Formação em **Sistemas para Internet** na **Fatec Jaú**, com foco em desenvol
 ## Formação
 
 - **Sistemas para Internet** — Fatec Jaú
+
+## Animes & mangás 🎌 — TomoshiAnimes
+
+Além da parte profissional, sou apaixonado por animes e mangás e criador da **Tomoshi Works**, onde desenvolvo histórias originais e conteúdo de anime como **TomoshiAnimes**.
+
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/142509204?v=4" alt="Foto de perfil anime de Josué — Fuyimiya" width="200" />
+
+  <img src="https://portifoliotomoshiworks.vercel.app/assets/manga/page_09.webp" alt="Página de mangá da Tomoshi Works" width="280" />
+</p>
+
+- 🎬 **Kwai:** [TomoshiAnimes](https://www.kwai.com/@TomoshiAnimes1000000)
+- 🎵 **TikTok:** [@tomoshianimes76](https://www.tiktok.com/@tomoshianimes76)
+- ▶️ **YouTube:** [TomoshiAnimes76](https://www.youtube.com/@TomoshiAnimes76)
+  <img src="https://portifoliotomoshiworks.vercel.app/assets/aistudio/foto_de_perfil_7a626215.jpeg" alt="Josué Rodrigues dos Santos — Tomoshi Works" width="280" />
