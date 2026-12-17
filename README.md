@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-fujimiya-com-foto.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="assets/banner-fujimiya-centralizado.jpg" alt="FUJIMIYA" width="100%" />
 </p>
 
 ## 👤 Sobre mim
