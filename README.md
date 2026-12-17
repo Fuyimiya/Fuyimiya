@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" /><br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,35:542A78,70:7B2FF7,100:FF2E9A&height=12" width="100%" alt="" />
 </p>
 
 <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
@@ -63,8 +63,8 @@ Além da parte profissional, sou apaixonado por animes e mangás e criador do **
 
 <p align="center">
   <img src="https://avatars.githubusercontent.com/u/142509204?v=4" alt="Foto de perfil anime de Josué — TomoshiAnimes" width="180" />
-  <img src="https://portifoliotomoshiworks.vercel.app/assets/manga/page_09.webp" alt="Página de mangá da Tomoshi Works" width="180" />
-  <img src="https://portifoliotomoshiworks.vercel.app/assets/aistudio/foto_de_perfil_7ac26215.jpeg" alt="Arte de perfil — TomoshiAnimes" width="180" />
+  <img src="https://www.tomoshi-works.com.br/assets/manga/page_09.webp" alt="Página de mangá da Tomoshi Works" width="180" />
+  <img src="https://www.tomoshi-works.com.br/assets/aistudio/foto_de_perfil_7ac26215.jpeg" alt="Arte de perfil — TomoshiAnimes" width="180" />
 </p>
 
 - ▶️ **YouTube:** [@TomoshiAnimes76](https://www.youtube.com/@TomoshiAnimes76)
