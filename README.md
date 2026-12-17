@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
 </p>
 
 <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
@@ -11,13 +11,18 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-542A78?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
-  <img src="https://img.shields.io/badge/Ja%C3%BA-SP-111111?style=for-the-badge" alt="Jaú, SP" />
+  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-7B2FF7?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
+  <img src="https://img.shields.io/badge/Ja%C3%BA-SP-FF2E9A?style=for-the-badge" alt="Jaú, SP" />
 </p>
 
 ---
 
-## 👤 Sobre mim
+<h2 align="center">👤 Sobre mim</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Mangak%C3%A1-FF2E9A?style=for-the-badge" alt="Mangaká" />
+  <img src="https://img.shields.io/badge/Desenvolvedor-7B2FF7?style=for-the-badge" alt="Desenvolvedor" />
+</p>
 
 Olá! Eu sou **Josué Rodrigues dos Santos**, de Jaú, SP, Brasil.
 
@@ -30,7 +35,20 @@ Também atuo como **designer gráfico autônomo** na **JR Design Studio** e sou 
 
 ---
 
-## 📖 Minhas obras
+<h2 align="center">⭐ Meu Projeto em Destaque</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/A_%C3%9Altima_L%C3%A2mina-111111?style=for-the-badge" alt="A Última Lâmina" />
+  <img src="https://img.shields.io/badge/Sombras_do_Sangue-FF2E9A?style=for-the-badge" alt="Sombras do Sangue" />
+</p>
+
+<h3 align="center">⚔️ A Última Lâmina — Sombras do Sangue 🩸</h3>
+
+Histórias originais criadas por mim, no universo dark e anime da minha identidade criativa.
+
+---
+
+<h2 align="center">📖 Minhas Obras</h2>
 
 Histórias originais criadas por mim:
 
@@ -39,25 +57,7 @@ Histórias originais criadas por mim:
 
 ---
 
-## 🚀 Projetos em destaque
-
-- 💼 **[portifolio-Tomoshi-Works](https://github.com/Fuyimiya/portifolio-Tomoshi-Works)** — portfólio com meus projetos, incluindo os trabalhos acadêmicos desenvolvidos na Fatec Jaú. [Ver o site](https://portifoliotomoshiworks.vercel.app)
-- 🎫 **[Ticket-Trade/Apresenta-o](https://github.com/Ticket-Trade/Apresenta-o)** — projeto em equipe da Fatec Jaú: marketplace de ingressos para eventos, com apresentação do sistema.
-- 🤖 **[Agente_Emprego](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
-- 📚 **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — repositório acadêmico com projetos e estudos da minha formação na Fatec Jaú.
-
----
-
-## 🧠 Áreas de conhecimento
-
-- 💻 Desenvolvimento web
-- 🔐 Cibersegurança
-- 🌐 Redes de computadores
-- 🎨 Criação de materiais visuais com Canva
-
----
-
-## 🎌 Animes & mangás — TomoshiAnimes
+<h2 align="center">🎌 Animes &amp; Mangás — TomoshiAnimes</h2>
 
 Além da parte profissional, sou apaixonado por animes e mangás e criador do **Tomoshi Animes**, onde desenvolvo histórias, artes e conteúdos inspirados nesse universo.
 
@@ -69,12 +69,37 @@ Além da parte profissional, sou apaixonado por animes e mangás e criador do **
 
 - ▶️ **YouTube:** [@TomoshiAnimes76](https://www.youtube.com/@TomoshiAnimes76)
 - 🎵 **TikTok:** [@TomoshiAnimes76](https://www.tiktok.com/@tomoshianimes76)
-- 🎬 **Kwai:** [@TomoshiAnimes76](https://www.kwai.com/@TomoshiAnimes1000000)
+- 🎬 **Kwai:** [@TomoshiAnimes76](https://www.kwai.com/@TomoshiAnimes1030000)
+
+---
+
+<h2 align="center">🚀 Projetos</h2>
+
+- 💼 **[portifolio-Tomoshi-Works](https://github.com/Fuyimiya/portifolio-Tomoshi-Works)** — projeto pessoal Tomoshi Works: portfólio e soluções digitais. [Ver o site](https://www.tomoshi-works.com.br)
+- 🎫 **[Ticket-Trade/Apresenta-o](https://github.com/Ticket-Trade/Apresenta-o)** — projeto em equipe da Fatec Jaú: marketplace de ingressos para eventos, com apresentação do sistema.
+- 🔎 **[Agente_Emprego](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
+- 📚 **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — repositório acadêmico com projetos e estudos da minha formação na Fatec Jaú.
+
+---
+
+<h2 align="center">🧠 Tecnologias</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Desenvolvimento_Web-7B2FF7?style=for-the-badge" alt="Desenvolvimento web" />
+  <img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-111111?style=for-the-badge" alt="Cibersegurança" />
+  <img src="https://img.shields.io/badge/Redes_de_Computadores-FF2E9A?style=for-the-badge" alt="Redes de computadores" />
+  <img src="https://img.shields.io/badge/Canva-542A78?style=for-the-badge" alt="Canva" />
+</p>
+
+- 💻 Desenvolvimento web
+- 🛡️ Cibersegurança
+- 🌐 Redes de computadores
+- 🎨 Criação de materiais visuais com Canva
 
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FUJIMIYA-542A78?style=for-the-badge" alt="FUJIMIYA" />
+  <img src="https://img.shields.io/badge/FUJIMIYA-7B2FF7?style=for-the-badge" alt="FUJIMIYA" />
   <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-111111?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
 </p>
 
