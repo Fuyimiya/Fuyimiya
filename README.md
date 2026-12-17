@@ -20,8 +20,8 @@
 <h2 align="center">👤 Sobre mim</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mangak%C3%A1-FF2E9A?style=for-the-badge" alt="Mangaká" />
-  <img src="https://img.shields.io/badge/Desenvolvedor-7B2FF7?style=for-the-badge" alt="Desenvolvedor" />
+  
+  
 </p>
 
 Olá! Eu sou **Josué Rodrigues dos Santos**, de Jaú, SP, Brasil.
@@ -38,8 +38,8 @@ Também atuo como **designer gráfico autônomo** na **JR Design Studio** e sou 
 <h2 align="center">⭐ Meu Projeto em Destaque</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/A_%C3%9Altima_L%C3%A2mina-111111?style=for-the-badge" alt="A Última Lâmina" />
-  <img src="https://img.shields.io/badge/Sombras_do_Sangue-FF2E9A?style=for-the-badge" alt="Sombras do Sangue" />
+  
+  
 </p>
 
 <h3 align="center">⚔️ A Última Lâmina — Sombras do Sangue 🩸</h3>
@@ -85,10 +85,10 @@ Além da parte profissional, sou apaixonado por animes e mangás e criador do **
 <h2 align="center">🧠 Tecnologias</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Desenvolvimento_Web-7B2FF7?style=for-the-badge" alt="Desenvolvimento web" />
-  <img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-111111?style=for-the-badge" alt="Cibersegurança" />
-  <img src="https://img.shields.io/badge/Redes_de_Computadores-FF2E9A?style=for-the-badge" alt="Redes de computadores" />
-  <img src="https://img.shields.io/badge/Canva-542A78?style=for-the-badge" alt="Canva" />
+  
+  
+  
+  
 </p>
 
 - 💻 Desenvolvimento web
@@ -99,8 +99,8 @@ Além da parte profissional, sou apaixonado por animes e mangás e criador do **
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FUJIMIYA-7B2FF7?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-111111?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
+  
+  
 </p>
 
-<p align="center"><em>🖤💜 FUJIMIYA — Sonhe. Crie. Evolua. 💜🖤</em></p>
+
