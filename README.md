@@ -2,105 +2,42 @@
   <img src="assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
 </p>
 
-<h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
-
-<p align="center">
-  <strong>Sonhe. Crie. Evolua.</strong><br />
-  <em>夢みて、創って、進化する。</em>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-7B2FF7?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
-  <img src="https://img.shields.io/badge/Ja%C3%BA-SP-FF2E9A?style=for-the-badge" alt="Jaú, SP" />
-</p>
-
----
-
-<h2 align="center">👤 Sobre mim</h2>
-
-<p align="center">
-  
-  
-</p>
+## 👤 Sobre mim
 
 Olá! Eu sou **Josué Rodrigues dos Santos**, de Jaú, SP, Brasil.
 
-Sou estudante de **Sistemas para Internet** na **Fatec Jaú**, com foco em **desenvolvimento web**, **cibersegurança** e **redes de computadores**.
+Sou estudante de **Desenvolvimento de Software Multiplataforma** na **Fatec Jaú**, desenvolvedor em formação e criador da **Tomoshi Works**.
 
-Também atuo como **designer gráfico autônomo** na **JR Design Studio** e sou o criador do **Tomoshi Animes**, onde uno tecnologia, design e a cultura dos animes e mangás.
+Atuo com **Backend, Frontend e Fullstack**, criando sites, sistemas, automações e soluções digitais com identidade própria.
 
-> 🖤 **FUJIMIYA** é a minha identidade criativa: dark, anime e japonesa, em preto `#111111` e roxo `#542A78`.
-> **Sonhe. Crie. Evolua.**
+- 🎓 Estudante de Desenvolvimento de Software Multiplataforma — Fatec Jaú
+- 💻 Desenvolvedor Backend, Frontend e Fullstack
+- 🌐 Criador da Tomoshi Works
+- 📍 Jaú, SP, Brasil
 
----
+> “Se você tem um sonho, você pode realizá-lo.”
 
-<h2 align="center">⭐ Meu Projeto em Destaque</h2>
+## 🚀 Meus projetos
 
-<p align="center">
-  
-  
-</p>
+- 🌐 **[Tomoshi Works](https://www.tomoshi-works.com.br)** — portfólio e soluções digitais
+- 🎓 **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — projetos e estudos acadêmicos da Fatec Jaú
+- 🤖 **[Agente_Emprego](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos
+- 📚 **[Site_MangaLicious](https://github.com/Fuyimiya/Site_MangaLicious)** — site de mangás em PHP
+- 🖥️ **[site_empresa](https://github.com/Fuyimiya/site_empresa)** — site de uma loja de hardware
 
-<h3 align="center">⚔️ A Última Lâmina — Sombras do Sangue 🩸</h3>
-
-Histórias originais criadas por mim, no universo dark e anime da minha identidade criativa.
-
----
-
-<h2 align="center">📖 Minhas Obras</h2>
-
-Histórias originais criadas por mim:
-
-- ⚔️ **A Última Lâmina do Amor**
-- 🩸 **Sombras do Sangue**
-
----
-
-<h2 align="center">🎌 Animes &amp; Mangás — TomoshiAnimes</h2>
-
-Além da parte profissional, sou apaixonado por animes e mangás e criador do **Tomoshi Animes**, onde desenvolvo histórias, artes e conteúdos inspirados nesse universo.
+## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/142509204?v=4" alt="Foto de perfil anime de Josué — TomoshiAnimes" width="180" />
-  <img src="https://www.tomoshi-works.com.br/assets/manga/page_09.webp" alt="Página de mangá da Tomoshi Works" width="180" />
-  <img src="https://www.tomoshi-works.com.br/assets/aistudio/foto_de_perfil_7ac26215.jpeg" alt="Arte de perfil — TomoshiAnimes" width="180" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,mysql,sqlite,git,github,vscode&perline=11" alt="Tecnologias" />
 </p>
 
-- ▶️ **YouTube:** [@TomoshiAnimes76](https://www.youtube.com/@TomoshiAnimes76)
-- 🎵 **TikTok:** [@TomoshiAnimes76](https://www.tiktok.com/@tomoshianimes76)
-- 🎬 **Kwai:** [@TomoshiAnimes76](https://www.kwai.com/@TomoshiAnimes1030000)
-
----
-
-<h2 align="center">🚀 Projetos</h2>
-
-- 💼 **[portifolio-Tomoshi-Works](https://github.com/Fuyimiya/portifolio-Tomoshi-Works)** — projeto pessoal Tomoshi Works: portfólio e soluções digitais. [Ver o site](https://www.tomoshi-works.com.br)
-- 🎫 **[Ticket-Trade/Apresenta-o](https://github.com/Ticket-Trade/Apresenta-o)** — projeto em equipe da Fatec Jaú: marketplace de ingressos para eventos, com apresentação do sistema.
-- 🔎 **[Agente_Emprego](https://github.com/Fuyimiya/Agente_Emprego)** — agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
-- 📚 **[Fujimiya](https://github.com/Fuyimiya/Fujimiya)** — repositório acadêmico com projetos e estudos da minha formação na Fatec Jaú.
-
----
-
-<h2 align="center">🧠 Tecnologias</h2>
+## 📫 Contato
 
 <p align="center">
-  
-  
-  
-  
+  <a href="https://github.com/Fuyimiya"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/josu%C3%A9-rodrigues-dos-santos-b03a4a35b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/fuyimiya/"><img src="https://img.shields.io/badge/Instagram-FF2E9A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tomoshi-works.com.br"><img src="https://img.shields.io/badge/Tomoshi_Works-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tomoshi Works" /></a>
 </p>
 
-- 💻 Desenvolvimento web
-- 🛡️ Cibersegurança
-- 🌐 Redes de computadores
-- 🎨 Criação de materiais visuais com Canva
-
----
-
-<p align="center">
-  
-  
-</p>
-
-
+<p align="center"><em>💜 Sonhe. Crie. Evolua. 🩷</em></p>
